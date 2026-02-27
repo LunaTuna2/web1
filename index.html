@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Me | Personal Site</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-1"></div>
+    <div class="ambient ambient-2"></div>
+
+    <header class="site-header container">
+      <a class="logo" href="#home">Your Name</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero container reveal">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Your Name — a creative builder with a product mindset.</h1>
+        <p class="hero-text">
+          I design, code, and ship digital experiences that feel polished,
+          useful, and human. This site is a quick snapshot of what I do and
+          what I'm excited to build next.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">See my work</a>
+          <a class="btn btn-secondary" href="#contact">Let's connect</a>
+        </div>
+      </section>
+
+      <section id="about" class="container panel reveal">
+        <h2>About me</h2>
+        <p>
+          I'm passionate about turning ideas into thoughtful products. I enjoy
+          working across the stack, collaborating with teams, and refining the
+          little details that make an experience memorable.
+        </p>
+      </section>
+
+      <section id="skills" class="container reveal">
+        <h2>Skills</h2>
+        <div class="grid cards-3">
+          <article class="card">
+            <h3>Design</h3>
+            <p>UI systems, interaction design, and visual storytelling.</p>
+          </article>
+          <article class="card">
+            <h3>Development</h3>
+            <p>Modern frontend architecture, APIs, and rapid prototyping.</p>
+          </article>
+          <article class="card">
+            <h3>Collaboration</h3>
+            <p>Product strategy, communication, and iterative delivery.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="container reveal">
+        <h2>Featured projects</h2>
+        <div class="grid cards-2">
+          <article class="card project">
+            <h3>Project One</h3>
+            <p>
+              A clean, conversion-focused web experience with modern branding
+              and fast performance.
+            </p>
+            <a href="#" aria-label="Open project one">View case study →</a>
+          </article>
+          <article class="card project">
+            <h3>Project Two</h3>
+            <p>
+              A dashboard redesign that improved clarity, accessibility, and
+              user confidence.
+            </p>
+            <a href="#" aria-label="Open project two">View case study →</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="container panel reveal">
+        <h2>Let's build something great</h2>
+        <p>Open to opportunities, collaborations, and ambitious ideas.</p>
+        <a class="btn btn-primary" href="mailto:you@example.com"
+          >you@example.com</a
+        >
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <p>© <span id="year"></span> Your Name. Crafted with care.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
